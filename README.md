@@ -1,4 +1,4 @@
-# @discord/embedded-app-sdk
+jamilsamangani45# @discord/embedded-app-sdk
 
 <p align="center">
   <img src="/assets/discord-embedded-apps.svg" alt="Discord Embedded App SDK" />
